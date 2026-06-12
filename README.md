@@ -1,0 +1,2 @@
+# RustRadishMinecraftLauncher
+Добавится потом
